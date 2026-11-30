@@ -1,0 +1,112 @@
+{
+  "name": "@deepseek-ai/dsh-yuanbao-search",
+  "version": "0.2.2-rc.1",
+  "private": true,
+  "description": "Measure brand visibility in ranked search results across providers.",
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./assets/*": "./lib/assets/*",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml",
+      "listedByDefault": false
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-util-values": "0.2.2-rc.1",
+    "@deepseek-ai/schemastery": "3.19.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "4.1.0",
+    "@deepseek-ai/dsh-client-connection": "0.2.2-rc.1",
+    "@deepseek-ai/dsh-credentials": "0.2.2-rc.1",
+    "@deepseek-ai/dsh-llm": "0.2.2-rc.1",
+    "@deepseek-ai/dsh-session": "0.2.2-rc.1"
+  },
+  "license": "MIT",
+  "files": [
+    "LICENSE",
+    "README.md",
+    "cordis.patch.yml",
+    "lib/assets/baidu-444a7b3891cb.png",
+    "lib/assets/deepseek-44770efc121b.png",
+    "lib/assets/doubao-ffb357eedcf7.png",
+    "lib/assets/glm-9a9d1c1c1481.png",
+    "lib/assets/kimi-07fac51c70f2.png",
+    "lib/assets/quark-f4c58a0c0c16.png",
+    "lib/assets/yuanbao-b16e5673fbb2.png",
+    "lib/client.js",
+    "lib/index.js",
+    "lib/types/analytics.d.ts",
+    "lib/types/baidu-options.d.ts",
+    "lib/types/baidu.d.ts",
+    "lib/types/batch-search.d.ts",
+    "lib/types/client/BaiduFilters.d.ts",
+    "lib/types/client/BatchPanel.d.ts",
+    "lib/types/client/DeepSeekFilters.d.ts",
+    "lib/types/client/DoubaoFilters.d.ts",
+    "lib/types/client/ExposureResults.d.ts",
+    "lib/types/client/GlmFilters.d.ts",
+    "lib/types/client/KeywordCreation.d.ts",
+    "lib/types/client/KeywordReport.d.ts",
+    "lib/types/client/PagePreview.d.ts",
+    "lib/types/client/ProjectHistory.d.ts",
+    "lib/types/client/ProviderLogo.d.ts",
+    "lib/types/client/RankedResult.d.ts",
+    "lib/types/client/Settings.d.ts",
+    "lib/types/client/Workbench.d.ts",
+    "lib/types/client/api.d.ts",
+    "lib/types/client/deepseek-query.d.ts",
+    "lib/types/client/index.d.ts",
+    "lib/types/client/locales.d.ts",
+    "lib/types/creation-options.d.ts",
+    "lib/types/creation.d.ts",
+    "lib/types/deepseek.d.ts",
+    "lib/types/domains.d.ts",
+    "lib/types/doubao-options.d.ts",
+    "lib/types/doubao.d.ts",
+    "lib/types/glm-options.d.ts",
+    "lib/types/glm.d.ts",
+    "lib/types/history.d.ts",
+    "lib/types/index.d.ts",
+    "lib/types/key-store.d.ts",
+    "lib/types/kimi.d.ts",
+    "lib/types/matching.d.ts",
+    "lib/types/paths.d.ts",
+    "lib/types/provider-access.d.ts",
+    "lib/types/search.d.ts",
+    "lib/types/types.d.ts",
+    "locale/de.json",
+    "locale/en.json",
+    "locale/es.json",
+    "locale/fr.json",
+    "locale/ja.json",
+    "locale/pt.json",
+    "locale/ru.json",
+    "locale/zh.json"
+  ]
+}

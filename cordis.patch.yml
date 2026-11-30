@@ -1,0 +1,3 @@
+- insert:
+    - id: yuanbao-search
+      name: '@deepseek-ai/dsh-yuanbao-search'
