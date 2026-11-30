@@ -27,3 +27,7 @@ dsh web
 [src](src/) 保存 TypeScript 和前端源码，[lib](lib/) 保存打包产物。要重新构建，在单独的 Harness `0.2.2-rc.1` 源码检出中，将本仓的 `src/`、`locale/`、`cordis.patch.yml` 和 [development](development/) 中的工作区清单与构建配置放入 `packages/experimental/yuanbao-search/`。如果仓库带有 `runtime/` 或 `skills/`，也将这些目录放到同一位置。在 Harness 根目录安装依赖并运行 `pnpm run build:artifacts`。独立仓使用精确版本的发布清单，工作区配置由 Harness 仓库解析。
 
 [MIT 许可证](LICENSE)。
+
+## 署名
+
+黄啊码负责此 Harness 插件的打包与维护，微信号为 `ama-huangama`。
